@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# runtime state / personal data - never publish real outreach data
+outreach_state.json
+outreach_state.json.bak
+outreach_state.json.tmp
+sent_log.csv
+drafts/
+contacts.csv
+cv.md
+cv.txt
+Yousry_Khaled_CV.pdf
+*.pdf
+
+# tooling / cache
+.claude/
+__pycache__/
+*.pyc
+.venv/
+venv/
