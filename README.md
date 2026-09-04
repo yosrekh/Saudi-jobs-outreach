@@ -86,8 +86,8 @@ This was designed to be used carefully, not as a spam cannon:
 ## Quickstart
 
 ```bash
-git clone https://github.com/yosrekh/saudi-jobs-outreach.git
-cd saudi-jobs-outreach
+git clone https://github.com/yosrekh/Saudi-jobs-outreach.git
+cd Saudi-jobs-outreach
 python -m pip install -r requirements.txt
 cp .env.example .env      # then fill in your own keys — see below
 python saudi_outreach.py
